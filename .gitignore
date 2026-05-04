@@ -1,3 +1,4 @@
+.tool-versions
 .DS_store
 target/
 /.registry/oci/*
